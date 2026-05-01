@@ -1,4 +1,4 @@
-# AutoML Experiment Runner (single-folder)
+# AutoML Experiment Runner
 
 What: Lightweight AutoML runner for tabular classification. Runs multiple models (Logistic, RandomForest, XGBoost, LightGBM), compares metrics (ROC AUC, accuracy, F1), and saves the best model.
 
